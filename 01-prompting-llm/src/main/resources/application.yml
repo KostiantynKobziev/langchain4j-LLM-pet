@@ -1,0 +1,8 @@
+server:
+  port: 8080
+
+azure:
+  openai:
+    api-key: ${AZURE_OPEN_AI_API_KEY}
+    endpoint: ${AZURE_OPEN_AI_ENDPOINT}
+    deployment: ${AZURE_OPEN_AI_DEPLOYMENT_NAME}
