@@ -1,8 +1,8 @@
 package com.example.promptingllm.rest.dto;
 
-public record PromptResponse(String response, Sentiment sentiment) {
+public record PromptResponse(String conversationId, String response, Tone tone) {
 
-  public static enum Sentiment {
+  public enum Tone {
     POSITIVE,
     NEGATIVE,
     NEUTRAL
