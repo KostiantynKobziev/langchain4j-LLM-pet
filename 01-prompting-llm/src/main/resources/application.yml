@@ -6,3 +6,7 @@ azure:
     api-key: ${AZURE_OPEN_AI_API_KEY}
     endpoint: ${AZURE_OPEN_AI_ENDPOINT}
     deployment: ${AZURE_OPEN_AI_DEPLOYMENT_NAME}
+
+logging:
+  level:
+    com.example.promptingllm: DEBUG
